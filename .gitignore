@@ -1,5 +1,20 @@
 node_modules/
 dist/
 
+logs/
 *log
 .DS_Store
+
+.env
+
+/mongo
+/postgres
+/src/generated/prisma
+
+/generated/prisma
+
+/generated/prisma
+
+/generated/prisma
+
+/src/generated/prisma
