@@ -61,7 +61,7 @@ const main = async () => {
 
     // console.log({logs});
 
-    Server.start();
+    // Server.start();
 }
 
 // "Función anónima autoinvocada"

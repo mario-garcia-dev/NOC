@@ -50,7 +50,7 @@ export class Server {
                     [fsLogRepository, mongoLogRepository, postgreSQLLogRepository],
                     () => console.log('Success'),
                     ( error ) => console.log('Error')
-                ).execute('https://gohyfkyfkjyogle.com')
+                ).execute('https://google.com')
             }
         );
 
